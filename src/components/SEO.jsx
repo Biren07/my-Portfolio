@@ -1,3 +1,5 @@
+"use client";
+
 import { useEffect } from "react";
 
 const DEFAULT_TITLE = "Birendra Singh Dhami | Full Stack Developer & MERN Specialist";
